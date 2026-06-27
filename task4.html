@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <h1>Fill in your information</h1>
+    <form action="">
+        <fieldset>
+            <legend>Form</legend>
+            <section>
+                <div>
+                    <label for="firstname">
+                        First name:
+                    </label>
+                    <br>
+                    <input type="text" id="firstname" required>
+                </div>
+                <div>
+                    <label for="lastname">
+                        Last name:
+                    </label>
+                    <br>
+                    <input type="text" id="lastname" required>
+                </div>
+                <div>
+                    <label for="email">
+                        Last name:
+                    </label>
+                    <br>
+                    <input type="email" id="email" required>
+                </div>
+            </section>
+            <br>
+            <section>
+                <div>
+                    <p><strong>Your Gender</strong></p>
+                    <span>
+                        <input type="radio" id="male" name="gender" checked>
+                        <label for="male">Male</label>
+                    </span>
+                    <span>
+                        <input type="radio" id="female" name="gender">
+                        <label for="female">Female</label>
+                    </span>
+                </div>
+                <div>
+                    <p><strong>Favorite Subjects</strong></p>
+                    <span>
+                        <input type="radio" id="cplus" name="subject">
+                        <label for="cplus">C++</label>
+                    </span>
+                    <span>
+                        <input type="radio" id="java" name="subject">
+                        <label for="java">Java</label>
+                    </span>
+                    <span>
+                        <input type="radio" id="csharp" name="subject" checked>
+                        <label for="csharp">C#</label>
+                    </span>
+                    <span>
+                        <input type="radio" id="php" name="subject">
+                        <label for="php">PHP</label>
+                    </span>
+                    <span>
+                        <input type="radio" id="sql" name="subject">
+                        <label for="sql">SQL</label>
+                    </span>
+                </div>
+                <div>
+                    <p><strong>Your City</strong></p>
+                    <div>
+                        <label for="city">City</label>
+                        <select name="city" id="city">
+                            <option value="irbid">Irbid</option>
+                            <option value="amman">Amman</option>
+                            <option value="zarqa">Zarqa</option>
+                        </select>
+                    </div>
+                </div>
+                <br>
+                <div>
+                    <label for="upload-image">Upload Image:</label>
+                    <input type="file" id="upload-image" name="uploadimage">
+                </div>
+                <br>
+                <div>
+                    <label for="info">Write About yourself:</label>
+                    <br>
+                    <textarea name="info" id="info" cols="50" rows="5" placeholder="Write here"></textarea>
+                </div>
+            </section>
+
+            <button type="submit">Submit</button>
+        </fieldset>
+    </form>
+
+</body>
+</html>

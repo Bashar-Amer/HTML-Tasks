@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Images in Tables</title>
+</head>
+<body>
+    <h1>Images in Tables</h1>
+    <hr>
+    <p>What are your favorite pets?</p>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Pet Image</th>
+                <th>More Facts about (as a Link)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Nokota_Horses_cropped.jpg/250px-Nokota_Horses_cropped.jpg" 
+                        alt="Horse image" width="320" height="240">
+                </td>
+                <td>
+                    <a href="https://en.wikipedia.org/wiki/Horse">Horse</a>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Dog_-_%E0%B4%A8%E0%B4%BE%E0%B4%AF-6.JPG/120px-Dog_-_%E0%B4%A8%E0%B4%BE%E0%B4%AF-6.JPG" 
+                        alt="Dog image" width="320" height="240">
+                </td>
+                <td>
+                    <a href="https://en.wikipedia.org/wiki/Dog">Dog</a>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFz5fYgrepcP696Zm4ZtlldGLC6hEr83HUhDcUWJoyK2l-Rqp2YrkMskunDA_R5Hy-722xpQrOgG2-ZhAuOhuQ1aBRtwaf4jp3tfRNlNQKmg&s=10" 
+                        alt="Cat image" width="320" height="240">
+                </td>
+                <td>
+                    <a href="https://en.wikipedia.org/wiki/Cat">Cat</a>
+                </td>
+            </tr>
+
+        </tbody>
+        
+    </table>
+    
+    <table border="2">
+        
+            <tr><th colspan="7">Time Table</th></tr>
+            <tr>
+                <th rowspan="6">Hours</th>
+                <th>Mon</th>
+                <th>Tue</th>
+                <th>Wed</th>
+                <th>Thu</th>
+                <th>Fri</th>
+            </tr>
+        
+            <tr>
+                <td>Math</td>
+                <td>Science</td>
+                <td>Math</td>
+                <td>Science</td>
+                <td>Arts</td>
+            </tr>
+            <tr>
+                <td>Math</td>
+                <td>Science</td>
+                <td>Math</td>
+                <td>Science</td>
+                <td>Arts</td>
+            </tr>
+            <tr>
+                <td colspan="5">Lunch</td>
+            </tr>
+
+            <tr>
+                <td>Math</td>
+                <td>Science</td>
+                <td>Math</td>
+                <td colspan="2" rowspan="2">Project</td>
+            </tr>
+            <tr>
+                <td>Math</td>
+                <td>Science</td>
+                <td>Math</td>
+            </tr>
+        
+    </table>
+
+    <br>
+
+    <table border="3">
+        <thead>
+            <tr>
+                <th colspan="2">Language and Frameworks</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Python</td>
+                <td>Django</td>
+            </tr>
+            <tr>
+                <td rowspan="2">JavaScript</td>
+                <td>React.js</td>
+            </tr>
+            <tr><td>Vue.js</td></tr>
+            <tr>
+                <td>Ruby</td>
+                <td>Ruby on Rails</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <br>
+
+    <table border="2">
+        <caption>Table Num. 2</caption>
+            <tr>
+                <td rowspan="2">Row 1-2, Col 1</td>
+                <td>Row 1, Col 2</td>
+                <td>Row 1, Col 3</td>
+                <td>Row 1, Col 4</td>
+            </tr>
+            <tr>
+                <td colspan="2" rowspan="2">Row 2-3, Col 2-3</td>
+                <td>Row 2, Col 4</td>
+            </tr>
+            <tr>
+                <td>Row 3, Col 1</td>
+                <td>Row 3, Col 4</td>
+            </tr>
+            <tr>
+                <td>Row 4, Col 1</td>
+                <td>Row 4, Col 2</td>
+                <td colspan="2">Row 4, Col 3-4</td>
+            </tr>
+    </table>
+
+    <br>
+
+    <table border="2">
+        <caption>TABLE USING COLSPAN,ROWSPAN</caption>
+
+        <tr>
+            <td colspan="2" rowspan="9">A</td>
+            <td colspan="2"  rowspan="8">B</td>
+            <td colspan="2"  rowspan="7">C</td>
+            <td colspan="2"  rowspan="6">D</td>
+            <td colspan="2"  rowspan="5">E</td>
+            <td colspan="2"  rowspan="4">F</td>
+            <td colspan="2"  colspan="2">AH</td>
+            <td colspan="2"  rowspan="4">H</td>
+            <td colspan="2"  rowspan="5">I</td>
+            <td colspan="2"  rowspan="6">J</td>
+            <td colspan="2"  rowspan="7">K</td>
+            <td colspan="2"  rowspan="8">L</td>
+            <td colspan="2"  rowspan="10">M</td>
+        </tr>
+        <tr>
+            <td colspan="2">G</td>
+        </tr>
+        <tr>
+            <td colspan="2">GH</td>
+        </tr>
+        <tr>
+            <td colspan="2">N</td>
+        </tr>
+        <tr>
+            <td colspan="2">O</td>
+        </tr>
+        <tr>
+            <td colspan="2">P</td>
+        </tr>
+        <tr>
+            <td>Q</td>
+        </tr>
+        <tr>
+            <td colspan="2">R</td>
+            <td>S</td>
+            <td>T</td>
+            <td colspan="2">U</td>
+            <td>V</td>
+            <td>W</td>
+            <td colspan="2">X</td>
+        </tr>
+        <tr>
+            <td colspan="12">Y</td>
+        </tr>
+        <tr>
+            <td colspan="2">Z</td>
+            <td>1</td>
+            <td>2</td>
+            <td>3</td>
+            <td>4</td>
+            <td colspan="2">5</td>
+            <td>6</td>
+            <td>7</td>
+            <td>8</td>
+            <td>9</td>
+            <td>10</td>
+        </tr>
+    </table>
+
+
+</body>
+</html>
